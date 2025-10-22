@@ -1,0 +1,20 @@
+FaceBlend is a computer vision project that explores the intricate process of face swapping, focusing specifically on achieving highly realistic and natural-looking results by comparing various image blending methodologies.
+
+The project implements a full face-swapping pipeline, from foundational feature detection to the final composite image generation. Our goal is to rigorously analyze and identify the most effective blending techniques—such as Alpha Blending and Poisson Blending—that contribute to visually seamless transitions.
+
+⚙️ Key Features
+Face and Facial Landmark Detection: Utilizes robust algorithms to accurately identify the face and localize key facial landmarks (eyes, nose, mouth, etc.), providing the necessary anchor points for alignment.
+
+Image Warping: Employs techniques like Affine Transformation to geometrically transform and align the source face onto the target face, ensuring a precise match.
+
+Comparative Blending Analysis: Implements and compares the visual quality of different blending methods (e.g., Alpha vs. Poisson) to assess their strengths and weaknesses in creating a cohesive final image.
+
+Mask Generation: Automatically generates precise masks to isolate and blend only the relevant facial features.
+
+💡 Why FaceBlend?
+Face-swapping relies heavily on the final blending step to hide artifacts and stitches. This project contributes to the field of computer vision by providing a clear, comparative study on how different blending algorithms impact the perceived quality and realism of a face swap.
+
+🛠 Technologies Used
+[Specify Language/Framework, e.g., Python]
+
+[Specify Libraries, e.g., OpenCV, Dlib, NumPy]

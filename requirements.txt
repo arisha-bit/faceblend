@@ -1,0 +1,5 @@
+ dlib 
+ opencv
+ numpy  
+ scipy
+ cmake
